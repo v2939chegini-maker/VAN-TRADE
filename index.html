@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d14">
+<title>VANTRADE | Intelligent Trading</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090d14;
+  color: #eef2f8;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+header {
+  padding: 22px 18px;
+  border-bottom: 1px solid #252b35;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #d6ad62;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.status {
+  color: #e4b85e;
+  font-size: 11px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 22px 16px;
+}
+
+.hero {
+  padding: 28px 5px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin: 0 0 12px;
+}
+
+.gold {
+  color: #d6ad62;
+}
+
+.muted {
+  color: #8792a3;
+  line-height: 1.9;
+  font-size: 13px;
+}
+
+.panel {
+  background: #111824;
+  border: 1px solid #263142;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 14px 0;
+}
+
+.panel h3 {
+  margin-top: 0;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.value {
+  font-size: 21px;
+  color: #d6ad62;
+  margin-top: 12px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #342b1d;
+  color: #e4b85e;
+  font-size: 11px;
+}
+
+button {
+  background: #d6ad62;
+  color: #111;
+  border: 0;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  color: #667184;
+  padding: 30px 12px;
+  font-size: 11px;
+}
+
+@media (max-width: 500px) {
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VANTRADE</div>
+  <div class="status">● نسخه اولیه</div>
+</header>
+
+<main>
+
+<section class="hero">
+  <span class="tag">INTELLIGENT TRADING</span>
+
+  <h1>
+    فراتر از بازار
+    <span class="gold">ببین.</span>
+  </h1>
+
+  <p class="muted">
+    پلتفرم هوشمند تحلیل بازار ارزهای دیجیتال؛
+    برای تصمیم‌گیری دقیق‌تر و معامله آگاهانه‌تر.
+  </p>
+
+  <button onclick="document.getElementById('market').scrollIntoView({behavior:'smooth'})">
+    مشاهده داشبورد
+  </button>
+</section>
+
+<h3 id="market">داشبورد بازار</h3>
+
+<div class="grid">
+
+  <div class="panel">
+    <div class="muted">وضعیت اتصال بازار</div>
+    <div class="value">متصل نیست</div>
+    <p class="muted">اتصال داده زنده در مرحله بعد فعال می‌شود.</p>
+  </div>
+
+  <div class="panel">
+    <div class="muted">موتور تحلیل</div>
+    <div class="value">در حال توسعه</div>
+    <p class="muted">سیستم تحلیل هنوز فعال نشده است.</p>
+  </div>
+
+  <div class="panel">
+    <div class="muted">BTC Dominance</div>
+    <div class="value">—</div>
+    <p class="muted">منتظر اتصال منبع داده</p>
+  </div>
+
+  <div class="panel">
+    <div class="muted">USDT Dominance</div>
+    <div class="value">—</div>
+    <p class="muted">منتظر اتصال منبع داده</p>
+  </div>
+
+</div>
+
+<section class="panel">
+  <h3>سیگنال‌های معاملاتی</h3>
+
+  <span class="tag">هنوز سیگنالی صادر نشده</span>
+
+  <p class="muted">
+    VANTRADE فقط پس از تحلیل داده‌های واقعی و بررسی شرایط بازار
+    سیگنال ارائه خواهد کرد.
+  </p>
+</section>
+
+<section class="panel">
+  <h3>هدف VANTRADE</h3>
+
+  <p class="muted">
+    تحلیل هوشمند، بررسی ساختار بازار، مدیریت ریسک و ارائه
+    فرصت‌های معاملاتی قابل ارزیابی.
+  </p>
+
+  <h3 class="gold">SEE BEYOND. TRADE SMARTER.</h3>
+</section>
+
+</main>
+
+<footer>
+  VANTRADE © 2026 — Intelligent Trading
+  <br>
+  این نسخه نمایشی است و توصیه مالی محسوب نمی‌شود.
+</footer>
+
+</body>
+</html>
